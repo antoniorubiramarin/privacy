@@ -3,25 +3,79 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Chrome Affiliate Suite — Privacy</title>
+  <title>LocalPilot Tools — Privacy Policy</title>
 </head>
 <body>
-  <h1>Privacy policy — browser extensions</h1>
-  <p><strong>Last updated:</strong> 2026-03-27</p>
-  <p>These utilities process data <strong>locally in your browser</strong>. We do not operate servers that collect your browsing history, page content, or personal identifiers.</p>
-  <h2>What we do not collect</h2>
+  <h1>Privacy policy — LocalPilot Tools browser extensions</h1>
+  <p><strong>Publisher:</strong> LocalPilot Tools</p>
+  <p><strong>Last updated:</strong> 2026-12-29</p>
+  <p>
+    This policy applies to all Chrome extensions published by <strong>LocalPilot Tools</strong>
+    (including SkyClaim, VaultEntropy, AliCheck, and our other utilities). Each extension performs its
+    main work <strong>locally in your browser</strong>. We do not operate backends that collect your
+    browsing history, full page content, or personal identifiers.
+  </p>
+
+  <h2>What we do not do</h2>
   <ul>
-    <li>No sale of personal data.</li>
-    <li>No tracking of URLs visited sent to our backends.</li>
-    <li>No remote execution of code (Manifest V3, bundled scripts only).</li>
+    <li>We do not sell your personal data.</li>
+    <li>We do not send your visited URLs to our servers for profiling or analytics.</li>
+    <li>We do not load or execute remote code (Manifest V3; only bundled scripts shipped with the extension).</li>
+    <li>Commercial / affiliate links open in a new tab <strong>only after you click</strong> an in-extension button.</li>
   </ul>
-  <h2>Local storage</h2>
-  <p>Session state (e.g. detected travel context) uses <code>chrome.storage.session</code> and is cleared when the browser session ends. Optional price history uses <code>chrome.storage.local</code> only if you enable tracking in-product.</p>
-  <h2>Third-party links</h2>
-  <p>Commercial buttons open retailer or partner sites in a new tab <strong>only after you click</strong>. Those sites have their own policies.</p>
-  <h2>Password extension (VaultEntropy)</h2>
-  <p>Breach check uses the k-anonymity API at haveibeenpwned.com with only a short hash prefix—never your full password.</p>
+
+  <h2>Local storage (<code>storage</code> permission)</h2>
+  <p>
+    Extensions may use <code>chrome.storage.local</code> or <code>chrome.storage.session</code> for
+    preferences, calculator inputs you choose to keep, or short-lived session context. Session storage is
+    cleared when the browser session ends. You can remove local data by uninstalling the extension or
+    clearing extension data in Chrome settings.
+  </p>
+
+  <h2>Host permissions (read-only context)</h2>
+  <p>
+    Some tools declare narrow host permissions (for example Google Flights or search result pages) so a
+    <strong>read-only</strong> content script can read flight or product context already visible on the
+    page to pre-fill the side panel calculator. These scripts do <strong>not</strong> modify third-party
+    pages, inject ads, or exfiltrate page HTML to our servers. Where monetization applies, the extension
+    <strong>stands down</strong> on merchant checkout pages.
+  </p>
+
+  <h2>SkyClaim (flight compensation estimate)</h2>
+  <p>
+    EU261/UK261 estimates use data you enter or that is read from supported flight-search pages solely to
+    populate the calculator. No claim is filed automatically; no passenger data is uploaded to LocalPilot Tools.
+  </p>
+
+  <h2>VaultEntropy (password strength &amp; breach check)</h2>
+  <p>
+    Password checking uses the k-anonymity range API at <code>haveibeenpwned.com</code> with only a short
+    hash prefix—never your full password or plaintext secret.
+  </p>
+
+  <h2>AliCheck and shopping helpers</h2>
+  <p>
+    Optional price history stays on your device if you enable it. Comparison and alerts do not send your
+    watch lists to LocalPilot Tools servers.
+  </p>
+
+  <h2>Third-party websites</h2>
+  <p>
+    When you click a retailer or partner link, that site’s own privacy policy applies. We do not control
+    third-party tracking on those sites.
+  </p>
+
+  <h2>Children</h2>
+  <p>Our extensions are general-purpose utilities and are not directed at children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>We may update this page. The “Last updated” date at the top will change when we do.</p>
+
   <h2>Contact</h2>
-  <p>Replace this paragraph with your contact email before publishing to the store.</p>
+  <p>
+    For privacy questions, use the <strong>developer contact email</strong> shown on each extension’s
+    Chrome Web Store listing, or the publisher contact in the Chrome Web Store developer dashboard for
+    LocalPilot Tools.
+  </p>
 </body>
 </html>
